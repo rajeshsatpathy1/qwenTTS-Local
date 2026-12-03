@@ -4,6 +4,8 @@ __pycache__/
 *.pyo
 *.pyd
 
+voice_references/
+
 .pytest_cache/
 .mypy_cache/
 
@@ -29,3 +31,8 @@ output*/
 *.log
 Thumbs.db
 Desktop.ini
+# Wealth podcast: personal scripts, notes and the phone-sync folder stay local
+wealth_podcast/scripts/
+wealth_podcast/private/
+wealth_podcast/phone_sync/
+HANDOFF_wealth_podcast.md
