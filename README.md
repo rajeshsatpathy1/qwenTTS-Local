@@ -27,6 +27,10 @@ Interactive workflow guide: https://rajeshsatpathy1.github.io/qwenTTS-Local/
 - `docs/TROUBLESHOOTING.md`: known failure modes and fixes
 - `docs/COMMANDS.md`: reusable commands
 
+## Use Cases
+
+- [Daily finance podcast](use_cases/wealth_podcast.md): turn book ideas into a short daily episode with one designed voice, a persona brief and a storyteller tone. Includes a flowchart and a sample MP3. It is set up to work with an AI coding agent such as Claude Code: point the agent at the use case and `wealth_podcast/`, give it a short brief about you, and review each episode.
+
 ## Requirements
 
 - Windows
