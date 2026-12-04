@@ -60,4 +60,8 @@ Episode 1, *The Psychology of Money*, 5 min 40 s, 192k MP3, rendered on an 8 GB 
 
 [Listen: ep01_2026-12-04_psychology-of-money.mp3](../samples/outputs/wealth_podcast/ep01_2026-12-04_psychology-of-money.mp3)
 
+## Where this goes next
+
+The same pipeline can run as a scheduled task that reads sources you follow, such as YouTube channels or a financial watchlist, and sends you an audio note only when something important surfaces. See [scheduled audio briefing](scheduled_audio_briefing.md).
+
 Educational content only, not personal financial advice.
