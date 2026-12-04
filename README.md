@@ -4,6 +4,8 @@ A Windows-first local workflow for generating narrated dialogue with Qwen3-TTS, 
 
 Interactive workflow guide: https://rajeshsatpathy1.github.io/qwenTTS-Local/
 
+Use case: [daily finance podcast](use_cases/wealth_podcast.md) | [Listen to a generated sample (MP3)](samples/outputs/wealth_podcast/ep01_2026-12-04_psychology-of-money.mp3)
+
 ## What This Project Does
 
 - Generates character-consistent speech from dialogue text files.
@@ -29,7 +31,7 @@ Interactive workflow guide: https://rajeshsatpathy1.github.io/qwenTTS-Local/
 
 ## Use Cases
 
-- [Daily finance podcast](use_cases/wealth_podcast.md): turn book ideas into a short daily episode with one designed voice, a persona brief and a storyteller tone. Includes a flowchart and a sample MP3. It is set up to work with an AI coding agent such as Claude Code: point the agent at the use case and `wealth_podcast/`, give it a short brief about you, and review each episode.
+- [Daily finance podcast](use_cases/wealth_podcast.md): turn book ideas into a short daily episode with one designed voice, a persona brief and a storyteller tone. Includes a flowchart and a [sample MP3](samples/outputs/wealth_podcast/ep01_2026-12-04_psychology-of-money.mp3). It is set up to work with an AI coding agent such as Claude Code: point the agent at the use case and `wealth_podcast/`, give it a short brief about you, and review each episode.
 
 ## Requirements
 
